@@ -1,0 +1,48 @@
+name: refresh-jp-pool
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/refresh.yml"
+permissions:
+  contents: write
+concurrency:
+  group: refresh-jp-pool
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build JP residential pool
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if python3 scripts/build_clash.py --country JP --tcp-only --top-n 16 --no-ur --out jp-full.yaml; then
+              ok=1; break
+            fi
+            echo "fetch attempt $i failed, retrying"
+            sleep 20
+          done
+          if [ "$ok" != "1" ]; then
+            echo "::warning::VPN Gate list fetch failed; keeping previous jp.yaml"
+            exit 0
+          fi
+          if ! python3 scripts/make_pool.py jp-full.yaml jp.yaml; then
+            echo "::warning::pool too thin this run; keeping previous jp.yaml"
+            exit 0
+          fi
+          rm -f jp-full.yaml scripts/ip_check_cache.json
+      - name: Commit refreshed pool
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jp.yaml
+          if git diff --cached --quiet; then
+            echo "pool unchanged"
+          else
+            git commit -m "refresh JP pool"
+            git push
+          fi
