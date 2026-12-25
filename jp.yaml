@@ -1,9 +1,9 @@
 # JP residential pool from VPN Gate public list; auto-refreshed.
 proxies:
-  - name: "JP-01-vpn147580804-4b7f"
+  - name: "JP-01-vpn106236784-5854"
     type: openvpn
-    server: 60.99.101.110
-    port: 1234
+    server: 203.76.85.171
+    port: 1475
     proto: tcp
     udp: false
     username: "vpn"
@@ -91,10 +91,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-02-vpn960273320-93a6"
+  - name: "JP-02-vpn907463033-ce2d"
     type: openvpn
-    server: 122.132.7.212
-    port: 1571
+    server: 218.220.155.188
+    port: 1327
     proto: tcp
     udp: false
     username: "vpn"
@@ -273,10 +273,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-04-vpn538168028-8ebd"
+  - name: "JP-04-vpn802843515-aa44"
     type: openvpn
-    server: 58.188.113.188
-    port: 443
+    server: 153.134.204.217
+    port: 1498
     proto: tcp
     udp: false
     username: "vpn"
@@ -364,10 +364,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-11-vpn344602886-64f9"
+  - name: "JP-05-vpn928190785-d1e0"
     type: openvpn
-    server: 113.153.88.108
-    port: 1566
+    server: 220.210.140.110
+    port: 1284
     proto: tcp
     udp: false
     username: "vpn"
@@ -455,10 +455,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-12-vpn981697033-b07b"
+  - name: "JP-12-vpn836545670-e31e"
     type: openvpn
-    server: 113.145.230.120
-    port: 1254
+    server: 133.114.158.248
+    port: 1910
     proto: tcp
     udp: false
     username: "vpn"
@@ -546,10 +546,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-13-kanratown-47e5"
+  - name: "JP-13-vpn897910605-ac4d"
     type: openvpn
-    server: 59.133.158.94
-    port: 992
+    server: 118.82.55.107
+    port: 1290
     proto: tcp
     udp: false
     username: "vpn"
@@ -637,10 +637,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-14-vpn143703231-0d03"
+  - name: "JP-14-vpn246938806-0417"
     type: openvpn
-    server: 118.237.36.183
-    port: 1372
+    server: 111.238.167.52
+    port: 1512
     proto: tcp
     udp: false
     username: "vpn"
@@ -728,10 +728,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-15-2i6-c548"
+  - name: "JP-15-vpn711674780-7d06"
     type: openvpn
-    server: 103.152.178.63
-    port: 443
+    server: 124.32.30.64
+    port: 1603
     proto: tcp
     udp: false
     username: "vpn"
@@ -819,10 +819,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-16-vpn553734099-8ba0"
+  - name: "JP-16-vpn583764032-6521"
     type: openvpn
-    server: 111.107.47.57
-    port: 1855
+    server: 115.36.204.213
+    port: 1464
     proto: tcp
     udp: false
     username: "vpn"
